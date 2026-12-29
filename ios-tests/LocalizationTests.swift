@@ -10,6 +10,7 @@ struct LocalizationTests {
         "Spanish": spanishStrings, "Italian": italianStrings, "Vietnamese": vietnameseStrings,
         "French": frenchStrings, "Chinese": chineseStrings, "Japanese": japaneseStrings,
         "Korean": koreanStrings, "Portuguese": portugueseStrings, "Turkish": turkishStrings,
+        "Russian": russianStrings,
     ]
 
     @Test("What a key says before its | never shows")

@@ -13,6 +13,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
     case korean
     case portuguese
     case turkish
+    case russian
 
     var id: String { rawValue }
 
@@ -30,6 +31,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .korean:     return "한국어"
         case .portuguese: return "Português"
         case .turkish:    return "Türkçe"
+        case .russian:    return "Русский"
         }
     }
 
@@ -50,6 +52,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         // All Portuguese variants use the Brazilian Portuguese translation.
         case "pt": return .portuguese
         case "tr": return .turkish
+        case "ru": return .russian
         default:   return .english
         }
     }
@@ -66,6 +69,7 @@ enum AppLanguage: String, CaseIterable, Identifiable {
         case .korean:         return koreanStrings
         case .portuguese:     return portugueseStrings
         case .turkish:        return turkishStrings
+        case .russian:        return russianStrings
         case .auto, .english: return nil
         }
     }
@@ -121,6 +125,7 @@ extension Localizer {
         case .korean:     return Locale(identifier: "ko_KR")
         case .portuguese: return Locale(identifier: "pt_BR")
         case .turkish:    return Locale(identifier: "tr_TR")
+        case .russian:    return Locale(identifier: "ru_RU")
         }
     }
 
@@ -140,6 +145,7 @@ extension Localizer {
         case .korean:         language = "ko"
         case .portuguese:     language = "pt"
         case .turkish:        language = "tr"
+        case .russian:        language = "ru"
         case .auto, .english: return .autoupdatingCurrent
         }
         guard let region = Locale.autoupdatingCurrent.region?.identifier else {
