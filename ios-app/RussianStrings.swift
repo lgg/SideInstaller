@@ -8,72 +8,72 @@ let russianStrings: [String: String] = [
 
     // MARK: - Shared
 
-    "Cancel": "Cancel",
-    "Copy": "Copy",
-    "Copy logs": "Copy logs",
+    "Cancel": "Отменить",
+    "Copy": "Копировать",
+    "Copy logs": "Копировать логи",
     "Email": "Email",
-    "Password": "Password",
-    "Install": "Install",
-    "Installing": "Installing",
-    "Cancelling": "Cancelling",
-    "Installed": "Installed",
-    "Something went wrong": "Something went wrong",
-    "an app by Frizzle & Cyberfilo": "an app by Frizzle & Cyberfilo",
-    "device": "device",
+    "Password": "Пароль",
+    "Install": "Установить",
+    "Installing": "Установка",
+    "Cancelling": "Отмена",
+    "Installed": "Установлено",
+    "Something went wrong": "Что-то пошло не так",
+    "an app by Frizzle & Cyberfilo": "разработано Frizzle и Cyberfilo",
+    "device": "устройство",
 
     // MARK: - Welcome
 
-    "I have accepted the": "I have accepted the",
-    "Start": "Start",
+    "I have accepted the": "Я принимаю",
+    "Start": "Начать",
 
     // Pre-iOS 27: the pairing file has to be imported
 
-    "You'll need a pairing file": "You'll need a pairing file",
+    "You'll need a pairing file": "Вам понадобится файл сопряжения",
     "This iPhone runs iOS %@. Only iOS %@ can pair with itself, so you'll have to make a pairing file on a computer — with jitterbugpair or pymobiledevice3 — and import it in the app. SideInstaller walks you through it.":
-        "This iPhone runs iOS %@. Only iOS %@ can pair with itself, so you'll have to make a pairing file on a computer — with jitterbugpair or pymobiledevice3 — and import it in the app. SideInstaller walks you through it.",
+        "На этом iPhone установлена iOS %@. Самостоятельное сопряжение возможно только в iOS %@, поэтому вам потребуется создать файл сопряжения на компьютере с помощью jitterbugpair или pymobiledevice3 и импортировать его в приложение. SideInstaller проведёт вас через все этапы.",
 
     // iOS 27 runs on this iPhone: recommended at setup
 
-    "Update to iOS %@": "Update to iOS %@",
+    "Update to iOS %@": "Обновитесь до iOS %@",
     "This iPhone can run iOS %@, where SideInstaller works without a computer: the iPhone pairs with itself, so there's no pairing file to make. Update in Settings › General › Software Update.":
-        "This iPhone can run iOS %@, where SideInstaller works without a computer: the iPhone pairs with itself, so there's no pairing file to make. Update in Settings › General › Software Update.",
-    "OK": "OK",
+        "Этот iPhone поддерживает iOS %@, в которой SideInstaller работает без компьютера: iPhone самостоятельно выполняет сопряжение, поэтому создавать файл сопряжения не нужно. Обновите iOS в разделе «Настройки» › «Основные» › «Обновление ПО».",
+    "OK": "ОК",
 
     // MARK: - Account setup & Settings › Account
 
-    "Sign in with your Apple ID": "Sign in with your Apple ID",
+    "Sign in with your Apple ID": "Войдите в свой Apple ID",
     "Don't worry, these are stored locally":
-        "Don't worry, these are stored locally",
+        "Не беспокойтесь, ваши данные хранятся локально",
     "Saved in this iPhone's keychain, and sent only to Apple when signing in.":
-        "Saved in this iPhone's keychain, and sent only to Apple when signing in.",
-    "Continue": "Continue",
-    "Set this up later": "Set this up later",
-    "Add Apple ID": "Add Apple ID",
-    "Edit Apple ID": "Edit Apple ID",
-    "Save": "Save",
+        "Данные хранятся в связке ключей этого iPhone и передаются только Apple при входе в аккаунт.",
+    "Continue": "Продолжить",
+    "Set this up later": "Настроить позже",
+    "Add Apple ID": "Добавить Apple ID",
+    "Edit Apple ID": "Изменить Apple ID",
+    "Save": "Сохранить",
     "Enter the password again to save this Apple ID.":
-        "Enter the password again to save this Apple ID.",
-    "Account": "Account",
-    "In use": "In use",
+        "Введите пароль ещё раз, чтобы сохранить этот Apple ID.",
+    "Account": "Аккаунт",
+    "In use": "Используется",
     "The Apple ID can't be changed while an app is being installed or refreshed.":
-        "The Apple ID can't be changed while an app is being installed or refreshed.",
-    "Edit": "Edit",
-    "Remove": "Remove",
+        "Нельзя изменить Apple ID во время установки приложения или продления срока действия его подписи.",
+    "Edit": "Изменить",
+    "Remove": "Удалить",
     "No Apple ID saved yet. Add one and SideInstaller will use it for every sign-in.":
-        "No Apple ID saved yet. Add one and SideInstaller will use it for every sign-in.",
-    "Remove this Apple ID?": "Remove this Apple ID?",
+        "Пока не сохранён ни один Apple ID. Добавьте его, и SideInstaller будет использовать его при каждом входе.",
+    "Remove this Apple ID?": "Удалить этот Apple ID?",
     "“%@” and its saved password will be deleted from this iPhone. Nothing changes on your Apple account.":
-        "“%@” and its saved password will be deleted from this iPhone. Nothing changes on your Apple account.",
+        "Apple ID «%@» и его сохранённый пароль будут удалены с этого iPhone. Ваш аккаунт Apple останется без изменений.",
     "This iPhone's keychain refused to store the password (error %d), so it's kept only until SideInstaller quits.":
-        "This iPhone's keychain refused to store the password (error %d), so it's kept only until SideInstaller quits.",
+        "Не удалось сохранить пароль в связке ключей iPhone (ошибка %d), поэтому он будет храниться только до закрытия SideInstaller.",
     "No Apple ID saved. Add one in Settings › Account.":
-        "No Apple ID saved. Add one in Settings › Account.",
+        "Нет сохранённого Apple ID. Добавьте его в разделе «Настройки» › «Аккаунт».",
 
-    "Add your Apple ID": "Add your Apple ID",
+    "Add your Apple ID": "Добавьте свой Apple ID",
     "Open Settings with the gear at the top right.":
-        "Open Settings with the gear at the top right.",
+        "Откройте настройки, нажав на значок шестерёнки в правом верхнем углу.",
     "Under Account, tap “Add Apple ID” and enter your email and password.":
-        "Under Account, tap “Add Apple ID” and enter your email and password.",
+        "В разделе «Аккаунт» нажмите «Добавить Apple ID» и введите email и пароль.",
 
     // MARK: - Tabs, Tools menu & two-factor prompt
 
