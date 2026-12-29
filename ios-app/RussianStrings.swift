@@ -77,74 +77,74 @@ let russianStrings: [String: String] = [
 
     // MARK: - Tabs, Tools menu & two-factor prompt
 
-    "Tools": "Tools",
+    "Tools": "Инструменты",
 
     // MARK: - Tabs & two-factor prompt
 
-    "Pairing": "Pairing",
-    "Certificates": "Certificates",
-    "Two-Factor Code": "Two-Factor Code",
-    "6-digit code": "6-digit code",
+    "Pairing": "Сопряжение",
+    "Certificates": "Сертификаты",
+    "Two-Factor Code": "Код двухфакторной аутентификации",
+    "6-digit code": "6-значный код",
     "Enter the code Apple just sent to your trusted device.":
-        "Enter the code Apple just sent to your trusted device.",
+        "Введите код, который Apple только что отправила на ваше доверенное устройство.",
     "Enter the code Apple texted to %@.":
-        "Enter the code Apple texted to %@.",
+        "Введите код, который Apple отправила по SMS на %@.",
     "Enter the code Apple texted to your phone.":
-        "Enter the code Apple texted to your phone.",
+        "Введите код, который Apple отправила по SMS на ваш телефон.",
     "Apple is calling %@. Enter the code you hear.":
-        "Apple is calling %@. Enter the code you hear.",
+        "Apple звонит на %@. Введите код, который услышите.",
     "Apple is calling your phone. Enter the code you hear.":
-        "Apple is calling your phone. Enter the code you hear.",
+        "Apple звонит на ваш телефон. Введите код, который услышите.",
     "Choose how Apple should send your verification code.":
-        "Choose how Apple should send your verification code.",
+        "Выберите способ получения кода подтверждения от Apple.",
     "Choose How to Get a Code":
-        "Choose How to Get a Code",
+        "Выберите способ получения кода",
     "Verify":
-        "Verify",
+        "Подтвердить",
     "Didn't get it?":
-        "Didn't get it?",
+        "Не получили код?",
     "Send a new code to my devices":
-        "Send a new code to my devices",
+        "Отправить новый код на мои устройства",
     "Text me a new code":
-        "Text me a new code",
+        "Отправить новый код по SMS",
     "Call me again":
-        "Call me again",
+        "Позвонить ещё раз",
     "Send a code to my Apple devices":
-        "Send a code to my Apple devices",
+        "Отправить код на мои устройства Apple",
     "Text %@":
-        "Text %@",
+        "Отправить SMS на %@",
     "Call %@":
-        "Call %@",
+        "Позвонить на %@",
     "Checking the code…":
-        "Checking the code…",
+        "Проверка кода…",
     "Requesting a new code…":
-        "Requesting a new code…",
+        "Запрос нового кода…",
     "Sending a code to your devices…":
-        "Sending a code to your devices…",
+        "Отправка кода на ваши устройства…",
     "Texting a code to %@…":
-        "Texting a code to %@…",
+        "Отправка кода по SMS на %@…",
     "Calling %@…":
-        "Calling %@…",
+        "Звонок на %@…",
 
     // MARK: - Install tab
 
-    "Update available": "Update available",
+    "Update available": "Доступно обновление",
     "SideInstaller %@ is available — you're on %@.":
-        "SideInstaller %@ is available — you're on %@.",
-    "Get the latest version": "Get the latest version",
+        "Доступна версия SideInstaller %@ — у вас установлена %@.",
+    "Get the latest version": "Скачать последнюю версию",
 
     // Release notes (About, the update banner's "What's new")
 
-    "Release notes": "Release notes",
-    "What changed in each version, from GitHub.": "What changed in each version, from GitHub.",
-    "New": "New",
-    "No notes for this version.": "No notes for this version.",
-    "View on GitHub": "View on GitHub",
-    "Open on GitHub": "Open on GitHub",
+    "Release notes": "История изменений",
+    "What changed in each version, from GitHub.": "Список изменений каждой версии, взято с GitHub.",
+    "New": "Новое",
+    "No notes for this version.": "Нет описания изменений для этой версии.",
+    "View on GitHub": "Посмотреть на GitHub",
+    "Open on GitHub": "Открыть на GitHub",
     "Couldn't load the release notes. Check your connection and try again.":
-        "Couldn't load the release notes. Check your connection and try again.",
+        "Не удалось загрузить историю изменений. Проверьте подключение к интернету и попробуйте снова.",
     "GitHub is limiting requests from this network. Try again in a few minutes.":
-        "GitHub is limiting requests from this network. Try again in a few minutes.",
+        "GitHub ограничивает запросы из этой сети. Попробуйте снова через несколько минут.",
 
     "From the website": "From the website",
     "Sign it with your Apple ID": "Sign it with your Apple ID",
