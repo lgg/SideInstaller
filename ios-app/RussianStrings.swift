@@ -268,78 +268,78 @@ let russianStrings: [String: String] = [
 
     // MARK: - Certificates tab
 
-    "Revoke this certificate?": "Revoke this certificate?",
-    "Revoke": "Revoke",
-    "Revoking": "Revoking",
+    "Revoke this certificate?": "Отозвать этот сертификат?",
+    "Revoke": "Отозвать",
+    "Revoking": "Отзыв...",
     "“%@” will be revoked. Apps already signed with it will stop launching on every device. This can't be undone.":
-        "“%@” will be revoked. Apps already signed with it will stop launching on every device. This can't be undone.",
-    "Refreshing": "Refreshing",
-    "Signing in": "Signing in",
-    "Refresh": "Refresh",
-    "Load certificates": "Load certificates",
-    "%d certificate(s)": "%d certificate(s)",
-    "No certificates": "No certificates",
+        "Сертификат «%@» будет отозван. Приложения, подписанные им, перестанут запускаться на всех устройствах. Это действие необратимо.",
+    "Refreshing": "Обновление...",
+    "Signing in": "Авторизация...",
+    "Refresh": "Обновить",
+    "Load certificates": "Загрузить сертификаты",
+    "%d certificate(s)": "Сертификатов: %d",
+    "No certificates": "Нет сертификатов",
     "This Apple ID has no development certificates to revoke.":
-        "This Apple ID has no development certificates to revoke.",
-    "Expired": "Expired",
-    "Expires %@": "Expires %@",
-    "Unnamed certificate": "Unnamed certificate",
+        "У этого Apple ID не найдены сертификаты разработчика для отзыва.",
+    "Expired": "Просрочен",
+    "Expires %@": "Действует до %@",
+    "Unnamed certificate": "Сертификат без имени",
     "This certificate has no serial number, so it can't be revoked.":
-        "This certificate has no serial number, so it can't be revoked.",
+        "У этого сертификата нет серийного номера, поэтому его невозможно отозвать.",
 
     // Export: the certificate SideInstaller signs with, as a .p12
     "This certificate has no serial number, so it can't be exported.":
-        "This certificate has no serial number, so it can't be exported.",
+        "У этого сертификата нет серийного номера, поэтому его невозможно экспортировать.",
     "Only the certificate SideInstaller signs with can be exported: the private key of any other stays on the device that asked Apple for it.":
-        "Only the certificate SideInstaller signs with can be exported: the private key of any other stays on the device that asked Apple for it.",
-    "Couldn't export the certificate: %@": "Couldn't export the certificate: %@",
-    "Export certificate": "Export certificate",
-    "Password (optional)": "Password (optional)",
-    "Export": "Export",
-    "Exporting": "Exporting",
+        "Экспортировать можно только сертификат, используемый SideInstaller для подписи. Закрытые ключи остальных сертификатов хранятся на устройствах, которые запросили их у Apple.",
+    "Couldn't export the certificate: %@": "Не удалось экспортировать сертификат: %@",
+    "Export certificate": "Экспорт сертификата",
+    "Password (optional)": "Пароль (опционально)",
+    "Export": "Экспорт",
+    "Exporting": "Экспорт…",
     "Saves this certificate and its private key as a .p12 file, for another signing app or a computer to sign with. Choose a password, which you'll need to import the file, or leave it empty: signing apps import it without one, but a Mac won't. Keep the file to yourself.":
-        "Saves this certificate and its private key as a .p12 file, for another signing app or a computer to sign with. Choose a password, which you'll need to import the file, or leave it empty: signing apps import it without one, but a Mac won't. Keep the file to yourself.",
+        "Сертификат и его закрытый ключ сохраняются в файл .p12 для подписи приложений на компьютере или в другом приложении. Укажите пароль, который потребуется при импорте файла, или оставьте поле пустым: приложения для подписи поддерживают импорт без пароля, а Mac — нет. Не передавайте этот файл другим людям.",
     "SideInstaller can export only the certificate it signs with, and none of these is it: a certificate's private key stays on the device that asked Apple for it.":
-        "SideInstaller can export only the certificate it signs with, and none of these is it: a certificate's private key stays on the device that asked Apple for it.",
-    "SideInstaller signs with this one": "SideInstaller signs with this one",
-    "SideInstaller itself is signed with this one": "SideInstaller itself is signed with this one",
+        "SideInstaller может экспортировать только сертификат, используемый для подписи, но его нет в этом списке. Закрытый ключ сертификата хранится на устройстве, которое запросило его у Apple.",
+    "SideInstaller signs with this one": "SideInstaller использует этот сертификат для подписи",
+    "SideInstaller itself is signed with this one": "Сам SideInstaller подписан этим сертификатом",
 
     // MARK: - SideStore's certificate (sidestore://certificate)
 
-    "Use SideStore's certificate": "Use SideStore's certificate",
-    "Checking the certificate": "Checking the certificate",
+    "Use SideStore's certificate": "Использовать сертификат SideStore",
+    "Checking the certificate": "Проверка сертификата",
     "SideStore opens and sends back its certificate. SideInstaller then signs with it too, so on a free Apple ID neither app has to revoke the other's.":
-        "SideStore opens and sends back its certificate. SideInstaller then signs with it too, so on a free Apple ID neither app has to revoke the other's.",
+        "SideStore откроется и передаст свой сертификат. SideInstaller также будет использовать его для подписи, поэтому при использовании бесплатного Apple ID приложениям не придётся отзывать сертификаты друг друга.",
     "Apple won't issue a second signing certificate for this Apple ID. If you're signed in to SideStore with it, SideInstaller can sign with SideStore's certificate too, and nothing is revoked. Otherwise, revoke the one it has: the install then continues, but it can't be undone.":
-        "Apple won't issue a second signing certificate for this Apple ID. If you're signed in to SideStore with it, SideInstaller can sign with SideStore's certificate too, and nothing is revoked. Otherwise, revoke the one it has: the install then continues, but it can't be undone.",
+        "Apple не выдаст второй сертификат для подписи этому Apple ID. Если вы авторизованы в SideStore с текущим Apple ID, SideInstaller сможет использовать тот же сертификат без отзыва существующего. В противном случае отзовите текущий сертификат, чтобы продолжить установку. Это действие необратимо.",
     "If you're signed in to SideStore with this Apple ID, tap “Use SideStore's certificate” above: SideInstaller signs with that one too, and nothing is revoked.":
-        "If you're signed in to SideStore with this Apple ID, tap “Use SideStore's certificate” above: SideInstaller signs with that one too, and nothing is revoked.",
+        "Если вы вошли в SideStore с этим Apple ID, нажмите «Использовать сертификат SideStore» выше. SideInstaller будет использовать тот же сертификат без отзыва существующего.",
     "SideInstaller signs with “%@” from now on. Nothing was revoked, so the apps already signed with it keep working.":
-        "SideInstaller signs with “%@” from now on. Nothing was revoked, so the apps already signed with it keep working.",
-    "SideInstaller already signs with “%@”.": "SideInstaller already signs with “%@”.",
+        "Теперь SideInstaller использует сертификат «%@» для подписи. Ни один сертификат не был отозван, поэтому уже подписанные им приложения продолжат работать.",
+    "SideInstaller already signs with “%@”.": "SideInstaller уже использует сертификат «%@» для подписи.",
     "That certificate isn't one of this Apple ID's: it has been revoked, or it belongs to another Apple ID (SideStore may be signed in with a different one). Nothing was changed.":
-        "That certificate isn't one of this Apple ID's: it has been revoked, or it belongs to another Apple ID (SideStore may be signed in with a different one). Nothing was changed.",
+        "Этот сертификат не принадлежит текущему Apple ID: он был отозван или принадлежит другому Apple ID. Возможно, в SideStore используется другой аккаунт. Никаких изменений не внесено.",
     "The certificate siboot left isn't one of this Apple ID's: it has been revoked, or siboot signed in with another Apple ID. Nothing was changed.":
-        "The certificate siboot left isn't one of this Apple ID's: it has been revoked, or siboot signed in with another Apple ID. Nothing was changed.",
+        "Сертификат, переданный siboot, был отозван или принадлежит другому Apple ID. Никаких изменений не внесено.",
     "The certificate siboot left couldn't be opened with the password it left. Nothing was changed. Install SideInstaller again with siboot to sign with the same certificate.":
-        "The certificate siboot left couldn't be opened with the password it left. Nothing was changed. Install SideInstaller again with siboot to sign with the same certificate.",
-    "Couldn't use that certificate: %@": "Couldn't use that certificate: %@",
+        "Не удалось открыть сертификат с паролем, переданным siboot. Никаких изменений не внесено. Переустановите SideInstaller через siboot, чтобы использовать тот же сертификат для подписи.",
+    "Couldn't use that certificate: %@": "Не удалось использовать сертификат: %@",
     "SideStore isn't installed on this iPhone, so there's no certificate to get from it.":
-        "SideStore isn't installed on this iPhone, so there's no certificate to get from it.",
+        "SideStore не установлен на этом iPhone, поэтому получить его сертификат невозможно.",
     "SideStore didn't send its certificate. If you haven't signed in to SideStore yet, it has none: sign in there with this Apple ID, then try again.":
-        "SideStore didn't send its certificate. If you haven't signed in to SideStore yet, it has none: sign in there with this Apple ID, then try again.",
+        "SideStore не передал свой сертификат. Если вы ещё не вошли в SideStore, у него нет сертификата. Войдите в SideStore с текущим Apple ID и попробуйте снова.",
     "Inside LiveContainer, SideStore can't send its certificate back to SideInstaller, and LiveContainer doesn't hold one yet. In LiveContainer's Settings, tap “Import Certificate From SideStore” (sign in to SideStore first if it has no certificate), then try again here.":
-        "Inside LiveContainer, SideStore can't send its certificate back to SideInstaller, and LiveContainer doesn't hold one yet. In LiveContainer's Settings, tap “Import Certificate From SideStore” (sign in to SideStore first if it has no certificate), then try again here.",
+        "При запуске внутри LiveContainer SideStore не может передать свой сертификат в SideInstaller, а в самом LiveContainer сертификат ещё не сохранён. В настройках LiveContainer нажмите «Import Certificate From SideStore» (если у SideStore нет сертификата, сначала авторизуйтесь со своим Apple ID в SideStore), затем попробуйте снова.",
     "The certificate LiveContainer holds for SideStore isn't one of this Apple ID's: it has been revoked, or it belongs to another Apple ID. Nothing was changed. If SideStore has made a new one since, tap “Refresh Certificate from SideStore” in LiveContainer's Settings, then try again here.":
-        "The certificate LiveContainer holds for SideStore isn't one of this Apple ID's: it has been revoked, or it belongs to another Apple ID. Nothing was changed. If SideStore has made a new one since, tap “Refresh Certificate from SideStore” in LiveContainer's Settings, then try again here.",
+        "Сертификат SideStore, сохранённый в LiveContainer, был отозван или принадлежит другому Apple ID. Никаких изменений не внесено. Если в SideStore был создан новый сертификат, сначала нажмите «Refresh Certificate from SideStore» в настройках LiveContainer и затем попробуйте снова.",
     "SideInstaller takes SideStore's certificate from LiveContainer and signs with it too, so on a free Apple ID neither app has to revoke the other's.":
-        "SideInstaller takes SideStore's certificate from LiveContainer and signs with it too, so on a free Apple ID neither app has to revoke the other's.",
-    "Sign with this certificate?": "Sign with this certificate?",
+        "SideInstaller получает сертификат SideStore из LiveContainer и использует его для подписи. При использовании бесплатного Apple ID приложениям не придётся отзывать сертификаты друг друга.",
+    "Sign with this certificate?": "Использовать этот сертификат для подписи?",
     "A link sent SideInstaller a signing certificate. Only use it if you asked for one: SideInstaller will sign apps with it from now on, in place of its own. It's used only if it's one of your Apple ID's certificates.":
-        "A link sent SideInstaller a signing certificate. Only use it if you asked for one: SideInstaller will sign apps with it from now on, in place of its own. It's used only if it's one of your Apple ID's certificates.",
-    "Use it": "Use it",
+        "SideInstaller получил сертификат для подписи через deep-link. Используйте его только в том случае, если вы сами его запросили. SideInstaller будет подписывать приложения этим сертификатом вместо собственного. Сертификат может быть использован только в том случае, если он принадлежит вашему Apple ID.",
+    "Use it": "Использовать",
     "That link was meant to carry a signing certificate, but what it holds can't be read.":
-        "That link was meant to carry a signing certificate, but what it holds can't be read.",
+        "Не удалось прочитать сертификат для подписи, переданный через deep-link.",
 
     // MARK: - Location tab
 
