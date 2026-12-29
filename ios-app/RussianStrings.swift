@@ -204,67 +204,67 @@ let russianStrings: [String: String] = [
 
     // MARK: - Pairing tab
 
-    "Pairing file ready": "Pairing file ready",
-    "No pairing file": "No pairing file",
-    "Pairing file": "Pairing file",
-    "Pairing…": "Pairing…",
-    "Regenerate": "Regenerate",
-    "Generate pairing file": "Generate pairing file",
-    "Export pairing file": "Export pairing file",
-    "Pair in Settings": "Pair in Settings",
-    "Install into an app": "Install into an app",
-    "Scanning": "Scanning",
-    "Rescan apps": "Rescan apps",
-    "Scan installed apps": "Scan installed apps",
-    "%d supported app installed": "%d supported app installed",
-    "%d supported apps installed": "%d supported apps installed",
-    "No supported apps found": "No supported apps found",
+    "Pairing file ready": "Файл сопряжения готов",
+    "No pairing file": "Нет файла сопряжения",
+    "Pairing file": "Файл сопряжения",
+    "Pairing…": "Сопряжение…",
+    "Regenerate": "Создать заново",
+    "Generate pairing file": "Создать файл сопряжения",
+    "Export pairing file": "Экспорт файла сопряжения",
+    "Pair in Settings": "Выполнить сопряжение в настройках",
+    "Install into an app": "Установка файла сопряжения",
+    "Scanning": "Сканирование",
+    "Rescan apps": "Повторить сканирование",
+    "Scan installed apps": "Сканировать установленные приложения",
+    "%d supported app installed": "Установлено %d поддерживаемое приложение",
+    "%d supported apps installed": "Установлено поддерживаемых приложений: %d",
+    "No supported apps found": "Поддерживаемые приложения не найдены",
     "Install an app like SideStore, StikDebug, or Feather first, then rescan.":
-        "Install an app like SideStore, StikDebug, or Feather first, then rescan.",
-    "Install pairing": "Install pairing",
+        "Сначала установите приложение, например SideStore, StikDebug или Feather, затем повторите сканирование.",
+    "Install pairing": "Установить файл сопряжения",
     "Pairing file ready. You can export it or install it into an app below.":
-        "Pairing file ready. You can export it or install it into an app below.",
-    "Pairing file installed into %@.": "Pairing file installed into %@.",
-    "Install pairing into all apps": "Install pairing into all apps",
-    "Installing into all apps": "Installing into all apps",
-    "Pairing file installed into all %d apps.": "Pairing file installed into all %d apps.",
-    "Couldn't write into %@.": "Couldn't write into %@.",
+        "Файл сопряжения готов. Вы можете экспортировать его или установить в одно из приложений ниже.",
+    "Pairing file installed into %@.": "Файл сопряжения установлен в %@.",
+    "Install pairing into all apps": "Установить файл сопряжения во все приложения",
+    "Installing into all apps": "Установка во все приложения",
+    "Pairing file installed into all %d apps.": "Файл сопряжения установлен во все приложения (%d).",
+    "Couldn't write into %@.": "Не удалось установить файл сопряжения в %@.",
     "Couldn't write into %@. The pairing file went into %@.":
-        "Couldn't write into %@. The pairing file went into %@.",
-    "The %@ record isn't a plist dictionary.": "The %@ record isn't a plist dictionary.",
+        "Не удалось установить файл сопряжения в %@. Успешно установлено в %@.",
+    "The %@ record isn't a plist dictionary.": "Запись %@ не является валидным словарём plist.",
 
     // Importing a pairing file (required below iOS 27, under Advanced from 27)
 
-    "Import pairing file": "Import pairing file",
-    "How do I make one?": "How do I make one?",
-    "(Optional)": "(Optional)",
-    "imported pairing file": "imported pairing file",
+    "Import pairing file": "Импорт файла сопряжения",
+    "How do I make one?": "Как создать файл сопряжения?",
+    "(Optional)": "(Опционально)",
+    "imported pairing file": "импортированный файл сопряжения",
     "No pairing file yet — tap “Import pairing file” first.":
-        "No pairing file yet — tap “Import pairing file” first.",
-    "Pairing file missing — import it first.": "Pairing file missing — import it first.",
+        "Файл сопряжения отсутствует — сначала нажмите «Импорт файла сопряжения».",
+    "Pairing file missing — import it first.": "Файл сопряжения отсутствует — сначала импортируйте его.",
     "%@ isn't a pairing file. Pick the file your computer made — a .mobiledevicepairing or .plist holding this iPhone's pair record.":
-        "%@ isn't a pairing file. Pick the file your computer made — a .mobiledevicepairing or .plist holding this iPhone's pair record.",
+        "%@ не является файлом сопряжения. Выберите созданный на компьютере файл .mobiledevicepairing или .plist, содержащий данные сопряжения этого iPhone.",
     "iOS %@ can't create its own pairing file — that needs iOS %@. Import one made on a computer under “Pairing file”, then try again.":
-        "iOS %@ can't create its own pairing file — that needs iOS %@. Import one made on a computer under “Pairing file”, then try again.",
+        "iOS %@ не может самостоятельно создать файл сопряжения — для этого требуется iOS %@. Импортируйте созданный на компьютере файл в разделе «Файл сопряжения» и попробуйте снова.",
 
     // MARK: - Pairing service status
 
-    "not paired": "not paired",
-    "connected": "connected",
-    "requesting Local Network…": "requesting Local Network…",
-    "Local Network denied": "Local Network denied",
-    "waiting for device…": "waiting for device…",
+    "not paired": "не сопряжено",
+    "connected": "подключено",
+    "requesting Local Network…": "запрос доступа к локальной сети…",
+    "Local Network denied": "доступ к локальной сети запрещён",
+    "waiting for device…": "ожидание устройства…",
     "advertising — open Settings › Privacy & Security › Developer Mode":
-        "advertising — open Settings › Privacy & Security › Developer Mode",
-    "enter PIN %@ in Settings": "enter PIN %@ in Settings",
-    "paired: %@ (%dB)": "paired: %@ (%dB)",
-    "failed: empty pairing file": "failed: empty pairing file",
-    "failed: %@": "failed: %@",
-    "Pairing is already in progress.": "Pairing is already in progress.",
+        "служба сопряжения запущена — откройте «Настройки» › «Конфиденциальность и безопасность» › «Режим разработчика»",
+    "enter PIN %@ in Settings": "введите PIN-код %@ в настройках",
+    "paired: %@ (%dB)": "сопряжено: %@ (%d Б)",
+    "failed: empty pairing file": "ошибка: пустой файл сопряжения",
+    "failed: %@": "ошибка: %@",
+    "Pairing is already in progress.": "Сопряжение уже выполняется.",
     "Local Network permission is off. Enable it in Settings › SideInstaller › Local Network, then try again.":
-        "Local Network permission is off. Enable it in Settings › SideInstaller › Local Network, then try again.",
+        "Доступ к локальной сети отключён. Разрешите его в разделе «Настройки» › SideInstaller › «Локальная сеть» и попробуйте снова.",
     "Pairing produced an empty file. Make sure you approved the pairing request, then try again.":
-        "Pairing produced an empty file. Make sure you approved the pairing request, then try again.",
+        "В результате сопряжения создан пустой файл. Убедитесь, что вы подтвердили запрос на сопряжение, и попробуйте снова.",
 
     // MARK: - Certificates tab
 
