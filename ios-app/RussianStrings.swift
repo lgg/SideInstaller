@@ -434,7 +434,7 @@ let russianStrings: [String: String] = [
     "No limit mapped · going %@": "Скорость %@ (рассчитанное ограничение)",
     "Going %@": "Скорость: %@",
     "No street name": "Улица без названия",
-    "Estimated speed limit %@": "Расчётное ограничение скорости: %@",
+    "Estimated speed limit %@": "Рассчитанное ограничение скорости: %@",
     "No speed limit": "Без ограничения скорости",
     "No route found between these stops. Move them onto roads or paths, or travel another way.":
         "Не удалось построить маршрут между этими точками. Переместите их либо выберите другой способ передвижения.",
