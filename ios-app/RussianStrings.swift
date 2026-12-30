@@ -402,73 +402,73 @@ let russianStrings: [String: String] = [
         "Маршрут остановлен. Устройство остаётся в достигнутой точке.",
     "Route playback stopped: %@": "Симуляция маршрута остановлена: %@",
     // Location › planned routes (OpenStreetMap).
-    "Add stop": "Add stop",
-    "Add as stop": "Add as stop",
-    "Plan a route": "Plan a route",
-    "Travel by": "Travel by",
+    "Add stop": "Добавить точку",
+    "Add as stop": "Добавить в маршрут",
+    "Plan a route": "Планирование маршрута",
+    "Travel by": "Способ передвижения",
     "Goes along each street at its speed limit, from OpenStreetMap. A street without one mapped gets the usual limit for its kind of road.":
-        "Goes along each street at its speed limit, from OpenStreetMap. A street without one mapped gets the usual limit for its kind of road.",
+        "Движение по улицам с учётом ограничений скорости из OpenStreetMap. Если ограничение не указано, используется стандартное значение для данного типа дороги.",
     "Rides streets and paths a bike can take, at a cycling pace.":
-        "Rides streets and paths a bike can take, at a cycling pace.",
-    "Walks streets and paths at a walking pace.": "Walks streets and paths at a walking pace.",
-    "Start where the device is": "Start where the device is",
+        "Движение со скоростью велосипедиста по доступным для велосипедов улицам и дорожкам.",
+    "Walks streets and paths at a walking pace.": "Движение по улицам и дорожкам со скоростью пешехода.",
+    "Start where the device is": "Начать с текущего местоположения устройства",
     "Move the map so the pin is on a place, then tap Add stop. Add as many as you like: the route goes to each in order.":
-        "Move the map so the pin is on a place, then tap Add stop. Add as many as you like: the route goes to each in order.",
-    "The device's location": "The device's location",
-    "Stop %d": "Stop %d",
-    "Clear stops": "Clear stops",
-    "Move up": "Move up",
-    "Move down": "Move down",
-    "Find route": "Find route",
-    "Finding route": "Finding route",
-    "Add one more stop to plan a route.": "Add one more stop to plan a route.",
+        "Переместите карту так, чтобы метка указывала на нужное место, затем нажмите «Добавить точку». Вы можете добавить любое количество точек — маршрут пройдёт через каждую из них по порядку.",
+    "The device's location": "Местоположение устройства",
+    "Stop %d": "Точка %d",
+    "Clear stops": "Удалить все точки",
+    "Move up": "Переместить выше",
+    "Move down": "Переместить ниже",
+    "Find route": "Построить маршрут",
+    "Finding route": "Построение маршрута…",
+    "Add one more stop to plan a route.": "Добавьте ещё одну точку для построения маршрута.",
     "Routes from OpenStreetMap, © OpenStreetMap contributors":
-        "Routes from OpenStreetMap, © OpenStreetMap contributors",
+        "Маршруты предоставлены OpenStreetMap, © участники OpenStreetMap",
     "Speed limits are mapped for all of it.":
-        "Speed limits are mapped for all of it.",
+        "Ограничения скорости для всего маршрута определены по картографическим данным.",
     "Speed limits are mapped for %d%% of it; the rest is estimated.":
-        "Speed limits are mapped for %d%% of it; the rest is estimated.",
-    "Average %@": "Average %@",
-    "Speed limit %@": "Speed limit %@",
-    "No speed limit · going %@": "No speed limit · going %@",
-    "No limit mapped · going %@": "No limit mapped · going %@",
-    "Going %@": "Going %@",
-    "No street name": "No street name",
-    "Estimated speed limit %@": "Estimated speed limit %@",
-    "No speed limit": "No speed limit",
+        "Ограничения скорости для %d%% маршрута определены по картографическим данным, для остальных участков — рассчитаны.",
+    "Average %@": "Средняя скорость: %@",
+    "Speed limit %@": "Ограничение скорости: %@",
+    "No speed limit · going %@": "Без ограничения скорости · скорость %@",
+    "No limit mapped · going %@": "Скорость %@ (рассчитанное ограничение)",
+    "Going %@": "Скорость: %@",
+    "No street name": "Улица без названия",
+    "Estimated speed limit %@": "Расчётное ограничение скорости: %@",
+    "No speed limit": "Без ограничения скорости",
     "No route found between these stops. Move them onto roads or paths, or travel another way.":
-        "No route found between these stops. Move them onto roads or paths, or travel another way.",
+        "Не удалось построить маршрут между этими точками. Переместите их либо выберите другой способ передвижения.",
     "A stop is too far from any road or path. Move it closer and try again.":
-        "A stop is too far from any road or path. Move it closer and try again.",
+        "Одна из точек находится слишком далеко от дороги. Переместите её ближе и попробуйте снова.",
     "Too many stops for the route server. Take some out and try again.":
-        "Too many stops for the route server. Take some out and try again.",
+        "Превышено максимальное количество точек маршрута. Удалите несколько точек и попробуйте снова.",
     "That route is too long for the route server. Make it shorter, or split it up.":
-        "That route is too long for the route server. Make it shorter, or split it up.",
+        "Маршрут слишком длинный для сервера маршрутизации. Сократите его или разделите на несколько частей.",
     "The route server is busy. Try again in a minute.":
-        "The route server is busy. Try again in a minute.",
+        "Сервер маршрутизации перегружен. Попробуйте снова через минуту.",
     "The route server couldn't plan this route (%@).":
-        "The route server couldn't plan this route (%@).",
+        "Сервер маршрутизации не смог построить маршрут (%@).",
 
     // MARK: - Entitlements tab
 
     "Entitlements": "Entitlements",
-    "Load apps": "Load apps",
-    "%d App ID": "%d App ID",
-    "%d App IDs": "%d App IDs",
-    "No App IDs": "No App IDs",
+    "Load apps": "Загрузить приложения",
+    "%d App ID": "App ID: %d",
+    "%d App IDs": "App ID: %d",
+    "No App IDs": "Нет App ID",
     "This Apple ID hasn't registered any apps yet. Install something with SideInstaller first, then come back.":
-        "This Apple ID hasn't registered any apps yet. Install something with SideInstaller first, then come back.",
-    "Memory and performance": "Memory and performance",
-    "Other free capabilities": "Other free capabilities",
+        "Для этого Apple ID ещё не зарегистрировано ни одного приложения. Сначала установите любое приложение через SideInstaller, затем вернитесь сюда.",
+    "Memory and performance": "Память и производительность",
+    "Other free capabilities": "Другие бесплатные возможности",
     "Beta": "Beta",
-    "Recommended": "Recommended",
-    "Select all": "Select all",
-    "None": "None",
-    "Enable %d selected": "Enable %d selected",
-    "Asking Apple": "Asking Apple",
-    "%d of %d enabled": "%d of %d enabled",
+    "Recommended": "Рекомендованные",
+    "Select all": "Выбрать все",
+    "None": "Не выбрано",
+    "Enable %d selected": "Включить выбранные (%d)",
+    "Asking Apple": "Запрос к Apple…",
+    "%d of %d enabled": "Включено %d из %d",
     "Install the app again for these to take effect.":
-        "Install the app again for these to take effect.",
+        "Переустановите приложение, чтобы изменения вступили в силу.",
 
     // MARK: - Sideloaded apps tab
 
@@ -1685,14 +1685,14 @@ let russianStrings: [String: String] = [
     "Customize %@":
         "Customize %@",
     "Change its name, icon or identifier, inject tweaks or add entitlements before it's signed.":
-        "Change its name, icon or identifier, inject tweaks or add entitlements before it's signed.",
+        "Измените название, иконку или идентификатор приложения, внедрите твики или добавьте Entitlements перед подписанием.",
     "Installs and refreshes are signed with your changes. Open it and tap Reset to go back to the build as published.":
         "Installs and refreshes are signed with your changes. Open it and tap Reset to go back to the build as published.",
     "%@ has no room left for another library to load.":
         "%@ has no room left for another library to load.",
     "%@ has no tweak library in it.": "%@ has no tweak library in it.",
     "%@ isn't a .deb, .dylib or .framework.": "%@ isn't a .deb, .dylib or .framework.",
-    "%@ isn't a list of entitlements.": "%@ isn't a list of entitlements.",
+    "%@ isn't a list of entitlements.": "Файл %@ не является списком Entitlements.",
     "%@ isn't built for this iPhone (arm64).": "%@ isn't built for this iPhone (arm64).",
     "%d items": "%d items",
     "1 item": "1 item",
@@ -1704,7 +1704,7 @@ let russianStrings: [String: String] = [
     "Brings %d more libraries": "Brings %d more libraries",
     "Brings 1 more library": "Brings 1 more library",
     "Changed": "Changed",
-    "Choose an entitlements file": "Choose an entitlements file",
+    "Choose an entitlements file": "Выбрать файл Entitlements",
     "Choose another file": "Choose another file",
     "Couldn't unpack %@: %@": "Couldn't unpack %@: %@",
     "From a file": "From a file",
@@ -1712,7 +1712,7 @@ let russianStrings: [String: String] = [
     "In this file": "In this file",
     "Inject into extensions too": "Inject into extensions too",
     "Its entitlements are signed in on top of the ones your provisioning profile gives, replacing any with the same name. The App ID and team always come from the profile. One the profile doesn't allow stops the app installing, and a free Apple ID allows few.":
-        "Its entitlements are signed in on top of the ones your provisioning profile gives, replacing any with the same name. The App ID and team always come from the profile. One the profile doesn't allow stops the app installing, and a free Apple ID allows few.",
+        "Entitlements из этого файла добавляются к Entitlements профиля подготовки при подписании, заменяя одноимённые значения. App ID и команда разработчика всегда берутся из профиля. Если профиль не разрешает хотя бы один из Entitlements, приложение не установится. Бесплатный Apple ID поддерживает лишь ограниченный набор Entitlements.",
     "Loads %@": "Loads %@",
     "Needs %@, which no tweak here adds, so the app may not open.":
         "Needs %@, which no tweak here adds, so the app may not open.",
